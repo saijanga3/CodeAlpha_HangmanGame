@@ -1,12 +1,12 @@
 import random
 print("----------Guessing Game----------")
 
-words = ["apple","tiger","chair"]
+words = ["apple","tiger","chair","school","india"]
 word = random.choice(words)
 
 print("word:","_"*len(word))
 
-chance = len(word)
+chance = 6
 guessed_letters = ""
 
 while chance > 0:
